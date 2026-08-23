@@ -1,44 +1,62 @@
-Concepts
-========
+# Concepts
 
-Core ROS2 building blocks (short and practical)
+ROS2 is built from several fundamental components that work together to create robot systems.
 
-- Nodes: independent processes that perform computation. Example: a
-  sensor node reads hardware and publishes messages.
-- Topics: asynchronous pub/sub channels for streaming data (e.g. sensor
-  readings). Use `ros2 topic list` and `ros2 topic echo /topic` to inspect.
-- Services: synchronous request/response APIs for configuration or queries.
-- Actions: long-running requests with feedback (useful for goals that
-  take time, e.g., move-to-position).
-- Parameters: runtime configuration values attached to nodes.
-- Messages: typed data schema used on topics and services.
-- Packages & workspaces: how code is organized and built (`ament`,
-  `colcon` for building).
+## Core Components
 
-Quick commands (example)
+| Component | Description | Example |
+|-----------|-------------|---------|
+| **Nodes** | Independent processes that perform computation | A sensor node reads hardware and publishes messages |
+| **Topics** | Asynchronous pub/sub channels for streaming data | Sensor readings are published to topics |
+| **Services** | Synchronous request/response APIs for configuration or queries | Get robot status, set parameters |
+| **Actions** | Long-running requests with feedback (for time-consuming goals) | Move-to-position with progress updates |
+| **Parameters** | Runtime configuration values attached to nodes | Sensor sensitivity settings |
+| **Messages** | Typed data schema used on topics and services | JSON or structured data format |
+| **Packages & Workspaces** | How code is organized and built (`ament`, `colcon`) | Organizing your robot's source code |
+
+## Quick Commands
+
+### Inspecting Topics
 ```bash
-# list topics
+# List all available topics
 ros2 topic list
 
-# echo a topic
+# Echo a specific topic to see its messages
 ros2 topic echo /chatter
+```
 
-# run example Python demo nodes
+### Running Demo Nodes
+```bash
+# Run example Python demo nodes
 ros2 run demo_nodes_py talker
 ros2 run demo_nodes_py listener
+```
 
-# create a simple Python package
+### Creating and Building Packages
+```bash
+# Create a simple Python package
 ros2 pkg create --build-type ament_python my_pkg
 
-# build your workspace
+# Build your entire workspace
 colcon build
+
+# Source the setup file to activate packages
 source install/setup.bash
 ```
 
-Short WSL notes
-- For Windows users: run ROS2 inside WSL2 (Ubuntu) and use WSLg for GUI apps.
-- Common pitfall: opening a Windows terminal and typing ROS commands
-  without starting WSL. If you're on Windows, remember to open a WSL shell
-  (e.g., Ubuntu) before running `ros2`.
+## Visual Learning
 
-Next: setup links and short Linux/WSL command explanations: [Setup](Setup.md).
+> **Note: Visual Learning**
+> - GIFs and screencasts illustrate commands and simulator interactions.
+> - These are available on each page for hands-on learning.
+
+## WSL Notes (Windows Users) ⚠️
+
+**Important:** ROS2 is designed to run inside WSL2 (Ubuntu), not in the Windows terminal.
+
+- **Run ROS2 inside WSL2 (Ubuntu)** and use WSLg for GUI apps.
+- **Common pitfall:** Opening a Windows terminal and typing ROS commands without starting WSL. If you're on Windows, remember to open a WSL shell (e.g., Ubuntu) before running `ros2`.
+
+## Next Step
+
+Learn about [Setup](Setup.md) links and short Linux/WSL command explanations!

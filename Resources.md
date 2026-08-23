@@ -1,19 +1,27 @@
-Resources
-=========
+# Resources
 
-Official documentation
-- ROS2 docs index: https://docs.ros.org
-- ROS2 Humble install (22.04): https://docs.ros.org/en/humble/Installation.html
-- ROS2 Jazzy/ROS 3 (24.04): https://docs.ros.org/en/jazzy/Installation.html
-- Gazebo Harmonic: https://gazebosim.org
+## Official Documentation
 
-Tutorials & examples
-- ROS2 Tutorials: https://docs.ros.org/en/latest/Tutorials.html
-- demo_nodes_py (installed with desktop packages) are useful to test
+| Resource | Description |
+|----------|-------------|
+| ROS2 Docs Index | https://docs.ros.org |
+| ROS2 Jazzy (24.04) | https://docs.ros.org/en/jazzy/Installation.html |
+| GazeboSim | https://gazebosim.org |
 
-Tools for screencasts & GIFs
-- ffmpeg (CLI) — capture or convert recordings to GIFs
-- OBS Studio — easy to use screen recorder
+## Tutorials & Examples
 
-Recommended reading
+| Resource | Description |
+|----------|-------------|
+| ROS2 Tutorials | https://docs.ros.org/en/latest/Tutorials.html |
+| demo_nodes_py | Useful to test with installed packages |
+
+## Tools for Screencasts & GIFs
+
+| Tool | Purpose |
+|------|---------|
+| ffmpeg (CLI) | Capture or convert recordings to GIFs |
+| OBS Studio | Easy to use screen recorder |
+
+## Recommended Reading
+
 - ROS2 concept guides and message definitions in the official docs
