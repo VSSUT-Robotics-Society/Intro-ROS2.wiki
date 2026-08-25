@@ -1,3 +1,6 @@
+> ## DEPRECATED: See [Home](Home.md)
+---
+
 # Inverted Pendulum - Project Structure and Runtime Interfaces
 
 This document explains the layout and runtime interfaces of the source tree under `src/` for the inverted-pendulum project. It is intended for students and professionals who need a quick mental model of the packages, important files, parameters, and the ROS/Gazebo topics, services and nodes involved.
