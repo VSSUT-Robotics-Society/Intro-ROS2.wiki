@@ -22,4 +22,4 @@ What this guide teaches
 
 ## Next Step
 
-Learn concrete [concepts](Concepts.md) on the next page!
+Learn concrete [concepts](Concepts) on the next page!

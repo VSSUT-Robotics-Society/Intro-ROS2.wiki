@@ -57,5 +57,5 @@
 **Problem**: You're still having issues after trying the above solutions.
 
 **Solution**:
-- AI is your friend - ask it what changes have to be done to fix them
-- If major issues are found: Capture terminal outputs, `ros2 topic list` and `ros2 node list`, and open an issue with those logs attached
+- **AI is your friend** - ask it what changes have to be done to fix them
+- If **major issues** are found: Capture terminal outputs, `ros2 topic list` and `ros2 node list`, and open an issue with those logs attached. We'll be happy to help you!

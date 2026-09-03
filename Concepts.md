@@ -59,4 +59,4 @@ source install/setup.bash
 
 ## Next Step
 
-Learn about [Setup](Setup.md) links and short Linux/WSL command explanations!
+Learn about [Setup](Setup) links and short Linux/WSL command explanations!

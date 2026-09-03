@@ -169,4 +169,4 @@ git checkout -b Furuta-Pendulum
 git checkout -b inv-pendulum
 ```
 ---
-For more documentation and detailed steps of *how this was made*, the thinking process of it and more are present within [PendulumProject](PendulumProject.md).
+For more documentation and detailed steps of *how this was made*, the thinking process of it and more are present within [PendulumProject](PendulumProject).
