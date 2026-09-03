@@ -20,7 +20,7 @@
 | Tool | Purpose |
 |------|---------|
 | ffmpeg (CLI) | Capture or convert recordings to GIFs |
-| OBS Studio | Easy to use screen recorder |
+| OBS Studio | (*Relatively*) Easy to use screen recorder |
 
 ## Recommended Reading
 

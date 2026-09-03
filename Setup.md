@@ -47,4 +47,4 @@ This makes the `ros2` CLI and your packages available in the shell.
 
 ## Next Step
 
-Learn about the sample pendulum project workflow: [PendulumProject](PendulumProject.md)!
+We are now ready to start with the [Exercises](Exercises.md)!

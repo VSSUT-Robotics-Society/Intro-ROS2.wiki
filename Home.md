@@ -34,6 +34,8 @@ Steps to Follow
 
 Each page suggests short screencasts or GIFs to illustrate the commands and simulator interactions.
 
+![Gazebo window on left showing a swinging pendulum; RViz window on right copying all movements.](assets/videos/intro-pendulum.gif)
+
 ## Next Step
 
 Open the **[Overview](Overview.md)** to get the big picture!
