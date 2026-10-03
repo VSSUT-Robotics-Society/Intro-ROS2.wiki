@@ -10,7 +10,7 @@ These short hands-on tasks map to the 3-day schedule and include verification co
 
 1. Open a fresh terminal and source the ROS distro:
    ```bash
-   # replace $ROS_DISTRO with `humble` or `jazzy` as appropriate
+   # replace $ROS_DISTRO with `humble` or `jazzy` or your installed version as appropriate
    source /opt/ros/$ROS_DISTRO/setup.bash
    ```
 
@@ -142,7 +142,7 @@ These short hands-on tasks map to the 3-day schedule and include verification co
    **Verify**: 
    - The node now nearly "locks" the arm in upright position.
 
-   - Test this by applying forces on the arm (see `Exercise 3`); the arm should recover itself back to upright.
+   - Test this by applying forces on the arm (see [Exercise 3](#exercise-3---simulator-exploration-day-2)); the arm should recover itself back to upright.
 
 ### Stretch Tasks
 
