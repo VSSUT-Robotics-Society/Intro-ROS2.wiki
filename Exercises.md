@@ -140,7 +140,7 @@ These short hands-on tasks map to the 3-day schedule and include verification co
    ros2 run pendulum_controller pid_controller_node
    ```
    **Verify**: 
-   - The node now nearly "locks" the arm in upright position.
+   - The node now holds the arm in upright position.
 
    - Test this by applying forces on the arm (see [Exercise 3](#exercise-3---simulator-exploration-day-2)); the arm should recover itself back to upright.
 

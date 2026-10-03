@@ -40,7 +40,7 @@ And all hardware capabilities are grouped into:
 > **Pre-requisite(s):**
 > 
 > For a better intuition, we build upon the [Inverted Pendulum](https://github.com/VSSUT-Robotics-Society/Intro-ROS2) project. So:
-> - Complete all [Exercises](Exercises.md) to start from a common point.
+> - Complete all [Exercises](Exercises) to start from a common point.
 > - As usual, source the directory and build it once:
 >   ```bash
 >   colcon build --symlink-install && source install/setup.bash
@@ -203,9 +203,9 @@ And all hardware capabilities are grouped into:
    ros2 run pendulum_controller pid_controller_node
    ```
    **Verify**: 
-   - Identical results to [Exercise 4](Exercises.md#exercise-4---controller-setup-day-3).
+   - Identical results to [Exercise 4](Exercises#exercise-4---controller-setup-day-3).
 
-   - Test this by applying forces on the arm (see [Exercise 3](Exercises.md#exercise-3---simulator-exploration-day-2)); the arm should recover itself back to upright.
+   - Test this by applying forces on the arm (see [Exercise 3](Exercises#exercise-3---simulator-exploration-day-2)); the arm should recover itself back to upright.
 
 ### Additional Branches!
 ---
@@ -214,7 +214,7 @@ Check out the overall project's state after performing all the above changes her
 git checkout -b all-ros
 ```
 ---
-For more documentation and detailed steps for setting up custom plugins, interfaces, and controllers: Check out [ROS2_Control Advanced](ROS2_Control_Advanced.md)
+For more documentation and detailed steps for setting up custom plugins, interfaces, and controllers: Check out [ROS2_Control Advanced](ROS2_Control_Advanced)
 
 ### Debugging? (Hardest part tbh)
 As ROS2 Control:
