@@ -13,7 +13,7 @@ This means you can write *generic algorithms* (called `controller`s) that use `c
 ### Why?
 *This is what stubbed me the most.* We are *allowed* to write custom nodes and topics for the specific hardware we're using, and it'll work just fine.
 
-> But this *comes at a cost*: For any team like ours who specializes in various robots types, this means **re-writing everything everytime** even one component changes. This also makes upgrading a **nightmare** (you can see that very clearly with [Omni-Bot](https://github.com/RockOnJeet/Omni-Bot) branches)
+> But this *comes at a cost*: For any team like ours who specializes in various robots types, this means **re-writing everything everytime** even one component changes. This also makes upgrading a **nightmare** (you can see that very clearly with [Omni-Bot](https://github.com/RockOnJeet/Omni-Bot/branches) branches)
 
 Implementing ROS2 control here allows us to follow a **strict format** of raw data conversion, so we know no other systems *except hardware-to-software parts* need to be changed. The software gets the same data, irrespective of whether it was from Gazebo or an Arduino.
 
@@ -48,7 +48,7 @@ And all hardware capabilities are grouped into:
 
 #### Exercise A: Clean out existing method(s)
 ---
-1. Let's strip out the topics from Gazebo native plugins, as ROS2 Control doesn't need those. Modify [ros_gz_bridge.yaml]():
+1. Let's strip out the topics from Gazebo native plugins, as ROS2 Control doesn't need those. Modify [ros_gz_bridge.yaml](https://github.com/VSSUT-Robotics-Society/Intro-ROS2/blob/main/pendulum_sim/config/ros_gz_bridge.yaml):
     ```diff
     ## Joint states (unidirectional from Gazebo -> ROS)
     - - ros_topic_name: "joint_states"
@@ -69,7 +69,7 @@ And all hardware capabilities are grouped into:
     -   lazy: false
     ```
 
-1. To start, we need to define which joint(s) the interfaces should belong to. Modify [robot.urdf.xacro]():
+1. To start, we need to define which joint(s) the interfaces should belong to. Modify [robot.urdf.xacro](https://github.com/VSSUT-Robotics-Society/Intro-ROS2/blob/main/pendulum_description/description/robot.urdf.xacro):
     ```diff
     <?xml version="1.0"?>
     <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="pendulum">
@@ -104,7 +104,7 @@ And all hardware capabilities are grouped into:
 
 #### Exercise B: Setup the controllers
 ---
-1. Now modify [gazebo.launch.py]() to start the controllers:
+1. Now modify [gazebo.launch.py](https://github.com/VSSUT-Robotics-Society/Intro-ROS2/blob/main/pendulum_sim/launch/gazebo.launch.py) to start the controllers:
     ```diff
     # Launch!
     return LaunchDescription([
@@ -148,7 +148,7 @@ And all hardware capabilities are grouped into:
 
 #### Exercise C: Setup the *feedback* controller
 ---
-1. Now the controllers we spawned aren't actually *feedback ones*, but rather *forwarding* data to/from topics. So let's map the topics again to our existing PID node. As topic is now `Float64MultiArray` instead of `Float64`, modify [pid_controller.py]():
+1. Now the controllers we spawned aren't actually *feedback ones*, but rather *forwarding* data to/from topics. So let's map the topics again to our existing PID node. As topic is now `Float64MultiArray` instead of `Float64`, modify [pid_controller.py](https://github.com/VSSUT-Robotics-Society/Intro-ROS2/blob/main/pendulum_controller/pendulum_controller/pid_controller.py):
     ```diff
     from sensor_msgs.msg import JointState
     - from std_msgs.msg import Bool, Float64
@@ -214,7 +214,7 @@ Check out the overall project's state after performing all the above changes her
 git checkout -b all-ros
 ```
 ---
-For more documentation and detailed steps for setting up custom plugins, interfaces, and controllers: Check out [ROS2_Control Advanced](ROS2_Control_Advanced)
+For more documentation and detailed steps for setting up custom plugins, interfaces, and controllers: Check out [ROS2_Control_Advanced](ROS2_Control_Advanced).
 
 ### Debugging? (Hardest part tbh)
 As ROS2 Control:
